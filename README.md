@@ -1,67 +1,23 @@
-# Williams — Infrastructure-Focused Software Engineer
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="System picture. A control room in the cloud above 32 apps, an engine room on my own hardware below. automated runs a day: 22,428, tickets resolved: 2,468 of 2,617, automations running: 111, database steps applied: 899, commits in twelve months: 18,338. Counted 24 DEC 2026." width="100%"></picture></p>
 
-I build production-grade web platforms, backend systems, and automation tools designed to run real businesses — not just demos.
+I'm Williams. I build **Foundry**, the platform behind my own products, next to a full-time job. A control room in the cloud keeps track of apps, providers and tickets. An engine room on my own hardware checks code, applies database changes and runs the jobs handed to it.
 
-My work focuses on reliability, security, scalability, and long-term maintainability.
+Most of my repositories are private, so this page shows the operation instead. The figures are counted by the platform and refreshed every morning.
 
----
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="Commits per week over 53 weeks: 18,338 in total across 38 repositories, weekly peak 1,696. 286 active days, longest run 112 days, current run 112 days." width="100%"></picture></p>
 
-## 🏗️ What I Build
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/route-dark.svg"><img src="assets/route-light.svg" alt="How work moves, one route with six stations: detector notices a fault, ticket collects the work, work writes the fix, check types, tests, review, live ships and is watched, evidence stays on the ticket. A failed check sends the work back." width="100%"></picture></p>
 
-• Infrastructure-driven web platforms (Next.js + Node.js)  
-• Custom backend systems and internal tools  
-• Self-hosted services and automation pipelines  
-• Production e-commerce backends  
-• Monitoring, deployment, and reliability systems  
-• Secure authentication architectures  
-• AI-assisted support and workflow automation  
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/open-source-dark.svg"><img src="assets/open-source-light.svg" alt="Open source: 2 public repositories" width="100%"></picture></p>
 
-Most projects are private and operate in real production environments.
+<p><a href="https://github.com/niccasWilliams/cronvello-sdk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-cronvello-sdk-dark.svg"><img src="assets/repo-cronvello-sdk-light.svg" alt="cronvello-sdk: Cron jobs in code, with a local scheduler and live dashboard. MIT licensed, zero runtime dependencies; optional hosted scheduling. TypeScript. MIT licence. 1 stars." width="100%"></picture></a></p>
 
----
+<p><a href="https://github.com/niccasWilliams/orvello-sdk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-orvello-sdk-dark.svg"><img src="assets/repo-orvello-sdk-light.svg" alt="orvello-sdk: @orvello/sdk — public, zero-dependency SDK for the orvello accounting &amp;amp; invoicing platform. TypeScript. MIT licence. 0 stars." width="100%"></picture></a></p>
 
-## ⚙️ Technology Stack
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" alt="Working with, in five layers: edge: Cloudflare for DNS, certificates, tunnels and static sites; apps: Next.js and React on the web, React Native on phones; services: Node.js with TypeScript, some Rust, Go and Python; data: PostgreSQL and S3 object storage; hosts: Railway, Hetzner, Coolify and my own hardware. Languages by size: TypeScript 95.2%, Rust 1.6%, JavaScript 1.1%, Python 1.1%, CSS 0.4%, Go 0.3%." width="100%"></picture></p>
 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![Node.js](https://img.shields.io/badge/node.js-%23339933.svg?style=for-the-badge&logo=node.js&logoColor=white)
-![Next.js](https://img.shields.io/badge/next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/support-dark.svg"><img src="assets/support-light.svg" alt="Running all this costs real money. If the open source work helps you, support for it is welcome." width="59.4%"></picture><a href="https://buymeacoffee.com/niccaswilliams"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/support-coffee-dark.svg"><img src="assets/support-coffee-light.svg" alt="Buy Me a Coffee" width="20.1%"></picture></a><a href="https://paypal.me/niccaswilliams"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/support-paypal-dark.svg"><img src="assets/support-paypal-light.svg" alt="PayPal" width="20.1%"></picture></a></p>
 
----
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/elsewhere-dark.svg"><img src="assets/elsewhere-light.svg" alt="Elsewhere" width="17.7%"></picture><a href="https://niccaswilliams.com/en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-site-dark.svg"><img src="assets/link-site-light.svg" alt="niccaswilliams.com" width="23.7%"></picture></a><a href="https://niccaswilliams.com/en/platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-platform-dark.svg"><img src="assets/link-platform-light.svg" alt="The platform" width="21.3%"></picture></a><a href="mailto:support@niccaswilliams.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-mail-dark.svg"><img src="assets/link-mail-light.svg" alt="support@niccaswilliams.com" width="36.8%"></picture></a></p>
 
-## 🔐 Engineering Approach
-
-• Security-first architecture  
-• Reliability and observability built-in  
-• Automation over manual operations  
-• Production-grade system design  
-• Long-term maintainability  
-
----
-
-## 📊 GitHub Activity
-
-![](https://github-readme-stats.vercel.app/api?username=niccasWilliams&theme=dark&hide_border=true&count_private=true)
-![](https://nirzak-streak-stats.vercel.app/?user=niccasWilliams&theme=dark&hide_border=true)
-
----
-
-## 📬 Contact
-
-For professional inquiries:
-
-📧 support@niccaswilliams.com  
-
----
-
-## ☕ Support Independent Engineering
-
-If you find my work valuable, you can support independent development:
-
-[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/niccaswilliams)
-[![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/niccaswilliams)
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/closing-dark.svg"><img src="assets/closing-light.svg" alt="Counted by the platform, refreshed every morning. Last count 24 DEC 2026." width="100%"></picture></p>
