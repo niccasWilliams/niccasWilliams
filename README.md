@@ -1,10 +1,10 @@
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="System picture. A control room in the cloud above 32 apps, an engine room on my own hardware below. automated runs a day: 22,428, tickets resolved: 2,468 of 2,617, automations running: 111, database steps applied: 899, commits in twelve months: 18,340. Counted 24 DEC 2026." width="100%"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="System picture. A control room in the cloud above 32 apps, an engine room on my own hardware below. automated runs a day: 22,428, tickets resolved: 2,470 of 2,620, automations running: 111, database steps applied: 899, commits in twelve months: 18,346. Counted 24 DEC 2026." width="100%"></picture></p>
 
 I'm Williams. I build **Foundry**, the platform behind my own products, next to a full-time job. A control room in the cloud keeps track of apps, providers and tickets. An engine room on my own hardware checks code, applies database changes and runs the jobs handed to it.
 
 Most of my repositories are private, so this page shows the operation instead. The figures are counted by the platform and refreshed every morning.
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="Commits per week over 53 weeks: 18,340 in total across 39 repositories, weekly peak 1,696. 286 active days, longest run 112 days, current run 112 days." width="100%"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="Commits per week over 53 weeks: 18,346 in total across 39 repositories, weekly peak 1,696. 286 active days, longest run 112 days, current run 112 days." width="100%"></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/route-dark.svg"><img src="assets/route-light.svg" alt="How work moves, one route with six stations: detector notices a fault, ticket collects the work, work writes the fix, check types, tests, review, live ships and is watched, evidence stays on the ticket. A failed check sends the work back." width="100%"></picture></p>
 
