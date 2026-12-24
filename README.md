@@ -55,7 +55,7 @@ Most projects are private and operate in real production environments.
 
 For professional inquiries:
 
-📧 support@orvello.de  
+📧 support@niccaswilliams.com  
 
 ---
 
