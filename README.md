@@ -1,10 +1,10 @@
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="System picture. A control room in the cloud above 32 apps, an engine room on my own hardware below. automated runs a day: 22,718, tickets resolved: 2,554 of 2,720, automations running: 114, database steps applied: 929, commits in twelve months: 19,539. Counted 27 DEC 2026." width="100%"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="System picture. A control room in the cloud above 32 apps, an engine room on my own hardware below. automated runs a day: 22,718, tickets resolved: 2,565 of 2,739, automations running: 114, database steps applied: 930, commits in twelve months: 19,691. Counted 28 DEC 2026." width="100%"></picture></p>
 
 I'm Williams. I build **Foundry**, the platform behind my own products, next to a full-time job. A control room in the cloud keeps track of apps, providers and tickets. An engine room on my own hardware checks code, applies database changes and runs the jobs handed to it.
 
 Most of my repositories are private, so this page shows the operation instead. The figures are counted by the platform and refreshed every morning.
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="Commits per week over 53 weeks: 19,539 in total across 39 repositories, weekly peak 2,338. 288 active days, longest run 115 days, current run 115 days." width="100%"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="Commits per week over 53 weeks: 19,691 in total across 39 repositories, weekly peak 2,460. 288 active days, longest run 116 days, current run 116 days." width="100%"></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/route-dark.svg"><img src="assets/route-light.svg" alt="How work moves, one route with six stations: detector notices a fault, ticket collects the work, work writes the fix, check types, tests, review, live ships and is watched, evidence stays on the ticket. A failed check sends the work back." width="100%"></picture></p>
 
@@ -20,4 +20,4 @@ Most of my repositories are private, so this page shows the operation instead. T
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/elsewhere-dark.svg"><img src="assets/elsewhere-light.svg" alt="Elsewhere" width="17.7%"></picture><a href="https://niccaswilliams.com/en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-site-dark.svg"><img src="assets/link-site-light.svg" alt="niccaswilliams.com" width="23.7%"></picture></a><a href="https://niccaswilliams.com/en/platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-platform-dark.svg"><img src="assets/link-platform-light.svg" alt="The platform" width="21.3%"></picture></a><a href="mailto:support@niccaswilliams.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-mail-dark.svg"><img src="assets/link-mail-light.svg" alt="support@niccaswilliams.com" width="36.8%"></picture></a></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/closing-dark.svg"><img src="assets/closing-light.svg" alt="Counted by the platform, refreshed every morning. Last count 27 DEC 2026." width="100%"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/closing-dark.svg"><img src="assets/closing-light.svg" alt="Counted by the platform, refreshed every morning. Last count 28 DEC 2026." width="100%"></picture></p>
