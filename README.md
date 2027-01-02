@@ -1,10 +1,10 @@
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="System picture. A control room in the cloud above 32 apps, an engine room on my own hardware below. automated runs a day: 22,722, tickets resolved: 2,618 of 2,789, automations running: 115, database steps applied: 947, commits in twelve months: 20,390. Counted 1 JAN 2027." width="100%"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="System picture. A control room in the cloud above 32 apps, an engine room on my own hardware below. automated runs a day: 22,722, tickets resolved: 2,627 of 2,801, automations running: 115, database steps applied: 948, commits in twelve months: 20,447. Counted 2 JAN 2027." width="100%"></picture></p>
 
 I'm Williams. I build **Foundry**, the platform behind my own products, next to a full-time job. A control room in the cloud keeps track of apps, providers and tickets. An engine room on my own hardware checks code, applies database changes and runs the jobs handed to it.
 
 Most of my repositories are private, so this page shows the operation instead. The figures are counted by the platform and refreshed every morning.
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="Commits per week over 53 weeks: 20,390 in total across 39 repositories, weekly peak 2,419. 290 active days, longest run 120 days, current run 120 days." width="100%"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="Commits per week over 53 weeks: 20,447 in total across 39 repositories, weekly peak 2,419. 290 active days, longest run 121 days, current run 121 days." width="100%"></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/route-dark.svg"><img src="assets/route-light.svg" alt="How work moves, one route with six stations: detector notices a fault, ticket collects the work, work writes the fix, check types, tests, review, live ships and is watched, evidence stays on the ticket. A failed check sends the work back." width="100%"></picture></p>
 
@@ -12,9 +12,9 @@ Most of my repositories are private, so this page shows the operation instead. T
 
 <p><a href="https://github.com/niccasWilliams/cronvello-sdk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-cronvello-sdk-dark.svg"><img src="assets/repo-cronvello-sdk-light.svg" alt="cronvello-sdk: Cron jobs in code, with a local scheduler and live dashboard. MIT licensed, zero runtime dependencies; optional hosted scheduling. TypeScript. MIT licence. 1 stars." width="100%"></picture></a></p>
 
-<p><a href="https://github.com/niccasWilliams/codevello"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-codevello-dark.svg"><img src="assets/repo-codevello-light.svg" alt="codevello: Terminal coding agent for your own OpenAI-compatible model endpoint. Every change is a diff you approve. Rust. Apache-2.0 licence. 0 stars." width="100%"></picture></a></p>
-
 <p><a href="https://github.com/niccasWilliams/orvello-sdk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-orvello-sdk-dark.svg"><img src="assets/repo-orvello-sdk-light.svg" alt="orvello-sdk: @orvello/sdk — public, zero-dependency SDK for the orvello accounting &amp;amp; invoicing platform. TypeScript. MIT licence. 0 stars." width="100%"></picture></a></p>
+
+<p><a href="https://github.com/niccasWilliams/codevello"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-codevello-dark.svg"><img src="assets/repo-codevello-light.svg" alt="codevello: Terminal coding agent for your own OpenAI-compatible model endpoint. Every change is a diff you approve. Rust. Apache-2.0 licence. 0 stars." width="100%"></picture></a></p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" alt="Working with, in five layers: edge: Cloudflare (DNS, certificates, tunnels and static sites); apps: Next.js, React and React Native (on the web and on phones); services: Node.js, TypeScript, Rust, Go, Python (TypeScript first, the others where they fit); data: PostgreSQL, S3 object storage (relational data and files); hosts: Railway, Hetzner, Coolify, Own hardware (managed cloud, rented servers and my own machines). Languages by size: TypeScript 93.6%, Rust 3.0%, Python 1.4%, JavaScript 1.1%, CSS 0.4%, Shell 0.3%, Go 0.3%." width="100%"></picture></p>
 
@@ -22,4 +22,4 @@ Most of my repositories are private, so this page shows the operation instead. T
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/elsewhere-dark.svg"><img src="assets/elsewhere-light.svg" alt="Elsewhere" width="17.7%"></picture><a href="https://niccaswilliams.com/en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-site-dark.svg"><img src="assets/link-site-light.svg" alt="niccaswilliams.com" width="23.7%"></picture></a><a href="https://niccaswilliams.com/en/platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-platform-dark.svg"><img src="assets/link-platform-light.svg" alt="The platform" width="21.3%"></picture></a><a href="mailto:support@niccaswilliams.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-mail-dark.svg"><img src="assets/link-mail-light.svg" alt="support@niccaswilliams.com" width="36.8%"></picture></a></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/closing-dark.svg"><img src="assets/closing-light.svg" alt="Counted by the platform, refreshed every morning. Last count 1 JAN 2027." width="100%"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/closing-dark.svg"><img src="assets/closing-light.svg" alt="Counted by the platform, refreshed every morning. Last count 2 JAN 2027." width="100%"></picture></p>
